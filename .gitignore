@@ -4,5 +4,5 @@ __pycache__/
 *.pyc
 data/interim/
 .venv/
-.venv311/.DS_Store
+.venv311/
 .DS_Store
