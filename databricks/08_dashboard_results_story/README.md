@@ -7,7 +7,7 @@ and a short results story. The dashboard reads the summary tables from stages 06
 and 07 and the event minutes from stage 04. This stage trains nothing and writes no
 tables.
 
-**Dashboard:** _paste the published dashboard link here_ ([PDF snapshot](dashboard.pdf))
+**Dashboard:** [open in Databricks](https://dbc-2df148da-0e2e.cloud.databricks.com/dashboardsv3/01f1f507a5231e3d9243e23af25d4502/published?o=7474656345736659) (needs access to our Databricks workspace; the [PDF snapshot](dashboard.pdf) shows the same page)
 
 ## The results story
 
@@ -25,15 +25,15 @@ tables.
 
 ## What is on the dashboard
 
-| Part | Dataset (SQL in the notebook) | Type | Fields |
-|---|---|---|---|
-| Headline | none | text box | the three points above |
-| Share of price change explained, by window | `uc1_price_impact` | grouped bar | x: symbol<br>y: 1 second, 10 seconds, 1 minute |
-| Next-trade accuracy | `uc2_next_trade` | grouped bar | x: symbol<br>y: Same as last trade, Model with order flow |
-| Symbol filter | `uc3_quote_minutes` | single-select filter | symbol |
-| Quote updates per minute around 8:30 AM ET | `uc3_quote_minutes` | line | x: `minute_vs_release`<br>y: `quote_updates`<br>colour: symbol |
-| Briefings written by `ai_query` | `ai_briefs` | table | symbol, Evidence, Briefing, Caveat |
-| Read with care | none | text box | limitations |
+| Part                                       | Dataset (SQL in the notebook) | Type                 | Fields                                                         |
+| ------------------------------------------ | ----------------------------- | -------------------- | -------------------------------------------------------------- |
+| Headline                                   | none                          | text box             | the three points above                                         |
+| Share of price change explained, by window | `uc1_price_impact`            | grouped bar          | x: symbol<br>y: 1 second, 10 seconds, 1 minute                 |
+| Next-trade accuracy                        | `uc2_next_trade`              | grouped bar          | x: symbol<br>y: Same as last trade, Model with order flow      |
+| Symbol filter                              | `uc3_quote_minutes`           | single-select filter | symbol                                                         |
+| Quote updates per minute around 8:30 AM ET | `uc3_quote_minutes`           | line                 | x: `minute_vs_release`<br>y: `quote_updates`<br>colour: symbol |
+| Briefings written by `ai_query`            | `ai_briefs`                   | table                | symbol, Evidence, Briefing, Caveat                             |
+| Read with care                             | none                          | text box             | limitations                                                    |
 
 The bond ETFs are labelled "(thin data)" and "(few trades)" on the charts so their tall
 bars are not read as findings. In the briefings table, click the arrow on a cell to read
@@ -55,10 +55,10 @@ the full text.
 
 ## Files in this folder
 
-| File | Contents |
-|---|---|
+| File                                                             | Contents                                                                                                |
+| ---------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- |
 | [`08_dashboard_results_story.py`](08_dashboard_results_story.py) | The SQL behind each dashboard dataset. Running it shows the same four tables the charts are drawn from. |
-| [`dashboard.pdf`](dashboard.pdf) | A snapshot of the published dashboard. |
+| [`dashboard.pdf`](dashboard.pdf)                                 | A snapshot of the published dashboard.                                                                  |
 
 ## How to run
 
